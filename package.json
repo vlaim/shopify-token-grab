@@ -1,0 +1,19 @@
+{
+  "name": "shopify-token-grab",
+  "version": "0.1.0",
+  "description": "Quick local OAuth flow to grab a Shopify Admin API access token via npx.",
+  "bin": {
+    "shopify-token-grab": "bin/cli.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "dependencies": {
+    "@ngrok/ngrok": "^1.4.1"
+  },
+  "license": "MIT"
+}
